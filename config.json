@@ -1,1 +1,11 @@
-
+  {
+    "schemaVersion": 1,
+    "policyVersion": 1,
+    "appId": "your.app.id",
+    "aiEnabled": true,
+    "message": "",
+    "latestVersion": "0.1.0",
+    "minimumSupportedVersion": "0.1.0",
+    "updateUrl": null,
+    "releaseNotes": ""
+  }
