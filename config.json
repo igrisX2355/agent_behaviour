@@ -1,7 +1,7 @@
   {
     "schemaVersion": 1,
     "policyVersion": 1,
-    "appId": "your.app.id",
+    "appId": "srijxgpt.app",
     "aiEnabled": true,
     "message": "",
     "latestVersion": "0.1.0",
