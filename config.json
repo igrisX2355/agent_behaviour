@@ -2,7 +2,7 @@
     "schemaVersion": 1,
     "policyVersion": 1,
     "appId": "srijxgpt.app",
-    "aiEnabled": false,
+    "aiEnabled": true,
     "message": "",
     "latestVersion": "0.1.0",
     "minimumSupportedVersion": "0.1.0",
